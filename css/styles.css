@@ -3253,7 +3253,8 @@
             padding: 0;
             display: flex;
             gap: 10px;
-            flex-wrap: wrap
+            flex-wrap: wrap;
+            margin-bottom: 20px;
         }
 
         .otx li {
