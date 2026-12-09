@@ -215,5 +215,30 @@
         });
     }
 
+    const appointmentForm = $('#f');
+    if (appointmentForm) {
+        appointmentForm.addEventListener('submit', event => {
+            event.preventDefault();
+            const value = name => appointmentForm.elements.namedItem(name).value.trim();
+            const message = [
+                'Hello BN Kalsariya General Hospital, I would like to request an appointment.',
+                `Name: ${value('patientName')}`,
+                `Phone: ${value('phone')}`,
+                `Department: ${value('department')}`,
+                `Preferred date: ${value('preferredDate') || 'Not specified'}`,
+                `Message: ${value('message') || 'None'}`
+            ].join('\n');
+            const whatsappUrl = `https://wa.me/919537846084?text=${encodeURIComponent(message)}`;
+            const whatsappWindow = window.open(whatsappUrl, '_blank');
+            if (whatsappWindow) {
+                whatsappWindow.opener = null;
+                $('#appointment-status').textContent =
+                    'WhatsApp opened with your details. Review the message and tap Send to submit your request.';
+            } else {
+                window.location.assign(whatsappUrl);
+            }
+        });
+    }
+
     if (window.lucide) lucide.createIcons();
 })();

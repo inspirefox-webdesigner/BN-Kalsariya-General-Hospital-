@@ -130,10 +130,25 @@ $("#theme").onclick = () => {
 };
 $("#f").onsubmit = (e) => {
   e.preventDefault();
-  const t = $("#toast");
-  t.classList.add("on");
-  setTimeout(() => t.classList.remove("on"), 3500);
-  e.target.reset();
+  const form = e.currentTarget;
+  const value = (name) => form.elements.namedItem(name).value.trim();
+  const message = [
+    "Hello BN Kalsariya General Hospital, I would like to request an appointment.",
+    `Name: ${value("patientName")}`,
+    `Phone: ${value("phone")}`,
+    `Department: ${value("department")}`,
+    `Preferred date: ${value("preferredDate") || "Not specified"}`,
+    `Message: ${value("message") || "None"}`,
+  ].join("\n");
+  const whatsappUrl = `https://wa.me/919537846084?text=${encodeURIComponent(message)}`;
+  const whatsappWindow = window.open(whatsappUrl, "_blank");
+  if (whatsappWindow) {
+    whatsappWindow.opener = null;
+    $("#appointment-status").textContent =
+      "WhatsApp opened with your details. Review the message and tap Send to submit your request.";
+  } else {
+    window.location.assign(whatsappUrl);
+  }
 };
 const fine = matchMedia("(pointer:fine)").matches;
 if (fine) {

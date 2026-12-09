@@ -29,7 +29,7 @@
                         aria-label="Close menu"><span data-lucide="x"></span></button><a href="../index.html">Home</a><a
                         href="../about.html">About</a><a href="../services.html" aria-current="page">Services</a><a
                         href="../contact.html">Contact</a><button id="theme" type="button"
-                        aria-label="Toggle color theme"><span data-lucide="sun-moon"></span></button><a class="btn p nav-appointment" href="../index.html#book"><span data-lucide="calendar-check" aria-hidden="true"></span> Book Appointment</a></div>
+                        aria-label="Toggle color theme"><span data-lucide="sun-moon"></span></button><a class="btn p nav-appointment" href="#book"><span data-lucide="calendar-check" aria-hidden="true"></span> Book Appointment</a></div>
                 <button id="burger" type="button" aria-label="Open menu" aria-controls="lk" aria-expanded="false"><span
                         data-lucide="menu"></span></button>
             </nav>
@@ -55,7 +55,7 @@
         <nav class="service-toc" aria-label="On this page">
             <div class="wrap"><a href="#overview">Overview</a><a href="#concerns">Common concerns</a><a
                     href="#steps">Your visit</a><a href="#prepare">What to bring</a><a href="#urgent">Urgent care</a><a
-                    href="#faq">FAQ</a><a href="#visit">Visit us</a></div>
+                    href="#faq">FAQ</a><a href="#book">Book appointment</a></div>
         </nav>
         <section class="service-section" id="overview">
             <div class="wrap service-intro">
@@ -225,29 +225,39 @@
                 </div>
             </div>
         </section>
-        <section class="service-section" id="visit">
-            <div class="wrap page-reveal"><span class="tag">Plan your visit</span>
-                <h2>Reaching the hospital</h2>
-                <p>Located in Devadh, Surat. Call ahead so the team can guide you.</p>
-                <div class="service-visit">
-                    <a class="service-visit-card" href="tel:+919537846084">
-                        <h3>Call the hospital</h3>
-                        <p>Ask about appointments, timings and current availability.</p><strong>+91 95378 46084</strong>
-                    </a>
-                    <a class="service-visit-card"
-                        href="https://www.google.com/maps/search/?api=1&amp;query=Block+No.51%2C+Plot+No.07%2C+Labhuba+Residency%2C+Devadh%2C+Surat">
-                        <h3>Find us</h3>
-                        <p>Block No.51, Plot No.07, Labhuba Residency, Opp. Mansorvar Society, 150ft Ring Road, Devadh,
-                            Surat.</p><strong>Open in Maps</strong>
-                    </a>
-                    <a class="service-visit-card" href="emergency.html">
-                        <h3>Emergency care</h3>
-                        <p>Emergency service is available 24 × 7 for urgent situations.</p><strong>Emergency
-                            services</strong>
-                    </a>
-                </div>
+            <section id="book">
+        <div class="wrap bg2">
+            <div>
+                <span class="tag page-reveal" style="color:#fff">Appointment</span>
+                <h2 class="page-reveal">Book your visit today</h2>
+                <p class="page-reveal" style="opacity:.85">Fill in the form to share your appointment request with our team on WhatsApp.</p>
+                <div class="ci page-reveal"><i><span data-lucide="phone" aria-hidden="true"></span></i>+91 95378 46084</div>
+                <div class="ci page-reveal"><i><span data-lucide="clock" aria-hidden="true"></span></i>Emergency Service 24 ? 7</div>
+                <div class="ci page-reveal"><i><span data-lucide="map-pin" aria-hidden="true"></span></i>Block No.51, Plot No.07, Labhuba Residency,
+                    Opp. Mansorvar Society, 150ft Ring Road, Devadh, Surat</div>
             </div>
-        </section>
+            <form id="f" class="page-reveal" autocomplete="on">
+                <input required name="patientName" autocomplete="name" aria-label="Your name" placeholder="Your name">
+                <input required name="phone" type="tel" autocomplete="tel" aria-label="Phone number" placeholder="Phone number">
+                <select name="department" aria-label="Department">
+                    <option>General Medicine (MD Physician)</option>
+                    <option>Pediatric (Child Care)</option>
+                    <option>Gynaecology &amp; Obstetrics</option>
+                    <option>Cancer Care / Oncology</option>
+                    <option>General Surgery</option>
+                    <option>Orthopaedics</option>
+                    <option>ENT</option>
+                    <option>Dermatology</option>
+                    <option>Urology</option>
+                </select>
+                <input type="date" name="preferredDate" aria-label="Preferred appointment date">
+                <textarea name="message" rows="3" aria-label="How we can help" placeholder="Tell us how we can help"></textarea>
+                <button class="btn p" type="submit">Confirm Appointment</button>
+                <p id="appointment-status" class="appointment-status" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
         <section class="service-section">
             <div class="wrap">
                 <div class="service-related"><a href="pediatrics.html">Paediatrics</a><a
