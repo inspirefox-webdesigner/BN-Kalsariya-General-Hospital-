@@ -747,6 +747,17 @@
             font-weight: 500
         }
 
+        a.ci {
+            color: inherit;
+            text-decoration: none
+        }
+
+        a.ci:focus-visible {
+            outline: 2px solid #ff9a55;
+            outline-offset: 5px;
+            border-radius: 10px
+        }
+
         .ci i {
             font-style: normal;
             flex: 0 0 48px;

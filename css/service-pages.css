@@ -918,7 +918,7 @@ a.service-visit-card:hover {
 }
 
 .service-detail #faq .service-faq summary {
-    padding: 22px 24px;
+    padding: 16px 18px;
 }
 
 .service-detail #faq .service-faq summary::before {
@@ -947,7 +947,7 @@ a.service-visit-card:hover {
 }
 
 .service-detail #faq .service-faq .faq-body p {
-    padding: 0 24px 22px 80px;
+    padding: 0 18px 16px 72px;
 }
 
 .services-directory .services-faq-section .fq {
@@ -1037,10 +1037,10 @@ a.service-visit-card:hover {
     }
 
     .service-detail #faq .service-faq summary {
-        padding: 18px 16px;
+        padding: 14px;
     }
 
     .service-detail #faq .service-faq .faq-body p {
-        padding: 0 16px 18px 62px;
+        padding: 0 14px 14px 58px;
     }
 }
