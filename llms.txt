@@ -1,0 +1,40 @@
+# BN Kalsariya General Hospital
+
+> Official website for BN Kalsariya General Hospital in Devadh, Surat, Gujarat, India. Find hospital information, medical departments, emergency service details, contact information, and directions.
+
+Base URL: https://bnkalsariyahospital.com/
+
+BN Kalsariya General Hospital lists nine medical departments, a modern operation theatre and labour room, and emergency service available 24/7. For appointment arrangements and current service availability, contact the hospital directly.
+
+Hospital address: Block No. 51, Plot No. 07, Labhuba Residency, Opp. Mansorvar Society, 150ft Ring Road, Devadh, Surat, Gujarat, India.
+Phone: +91 95378 46084.
+Emergency service: 24/7.
+Directions: https://maps.app.goo.gl/y43aCvLUtajvN5nu7
+
+## Main pages
+
+- [Home](https://bnkalsariyahospital.com/): Hospital overview and emergency contact.
+- [About](https://bnkalsariyahospital.com/about.html): Hospital information and patient-first approach.
+- [Medical services](https://bnkalsariyahospital.com/services.html): Directory of departments and facilities.
+- [Contact](https://bnkalsariyahospital.com/contact.html): Phone, WhatsApp, address, and directions.
+
+## Medical departments
+
+- [General Medicine](https://bnkalsariyahospital.com/services/general-medicine.html): Consultation information and appointment details.
+- [Paediatrics](https://bnkalsariyahospital.com/services/pediatrics.html): Child health consultation information.
+- [Gynaecology and Obstetrics](https://bnkalsariyahospital.com/services/gynaecology-obstetrics.html): Women's health and pregnancy-related consultation information.
+- [Cancer Care](https://bnkalsariyahospital.com/services/cancer-care.html): Oncology consultation and service information.
+- [General Surgery](https://bnkalsariyahospital.com/services/general-surgery.html): Surgical consultation information.
+- [Orthopaedics](https://bnkalsariyahospital.com/services/orthopaedics.html): Bone and joint consultation information.
+- [ENT](https://bnkalsariyahospital.com/services/ent.html): Ear, nose, and throat consultation information.
+- [Dermatology](https://bnkalsariyahospital.com/services/dermatology.html): Skin, hair, and nail consultation information.
+- [Urology](https://bnkalsariyahospital.com/services/urology.html): Urology consultation information.
+
+## Hospital facilities and urgent care
+
+- [24/7 Emergency Care](https://bnkalsariyahospital.com/services/emergency.html): Emergency service information; call +91 95378 46084.
+- [OT and Labour Room](https://bnkalsariyahospital.com/services/ot-labour-room.html): Operation theatre and labour room facility information.
+
+## Site information
+
+- [XML sitemap](https://bnkalsariyahospital.com/sitemap.xml): Index of public HTML pages.
