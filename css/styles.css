@@ -1131,7 +1131,8 @@
 
         .dr h3 {
             font-size: 1.1rem;
-            color: var(--navy)
+            color: var(--navy);
+            margin-bottom: 3px;
         }
 
         .dr p {
